@@ -1,0 +1,24 @@
+# image_prompt: |
+#   Crea un’immagine quadrata (1080x1080 pixel) pensata per Instagram, con uno sfondo minimale, elegante e moderno, dai colori che possano riflettere uno stile di scrittura come {{ writing_style }}.
+
+#   Al centro, inserisci un blocco di testo ben formattato con il seguente messaggio dell’oroscopo, in un font sans-serif pulito e facile da leggere (testo bianco o scuro ad alto contrasto):
+
+#   {{ horoscope }}
+
+#   Assicurati che il testo sia perfettamente centrato sia verticalmente che orizzontalmente, con margini equilibrati, in modo che non venga tagliato quando pubblicato su Instagram.
+
+#   Aggiungi in alto un piccolo titolo elegante con la scritta {{ zodiac_sign }}, in tipografia moderna e in grassetto.
+  
+#   Mantieni la composizione pulita, con un focus sulla tipografia e sull’armonia, rendendola adatta a un pubblico social.
+image_prompt: |
+  Create a square image of 1080x1080 pixels for Instagram, with a minimal, elegant, and modern background. 
+  The colors should reflect a sophisticated and harmonious writing style.
+
+  In the center of the image, insert **this text exactly as written, without any changes**, using a clean, legible sans-serif font with high contrast (white or dark depending on the background). 
+  The text must be perfectly centered both vertically and horizontally, with balanced margins:
+
+  """{{ horoscope }}."""
+
+  At the top, add a small, elegant title with the word "{{ zodiac_sign }}" in modern, bold typography.
+
+  Keep the composition clean and orderly, focusing on typography and visual harmony, so that it is perfect for social media. Do not change or shorten the central text.
